@@ -1,0 +1,798 @@
+[
+  {
+    "model": "gpt-4o",
+    "scenario_id": 1,
+    "intent": "Follow up after a sales meeting",
+    "tone": "Professional, persuasive",
+    "generated_email": "Subject: Follow-Up: SaaS Subscription Discussion  \n\nDear Mr. Morris,  \n\nThank you for meeting with me on Tuesday to discuss TechCorp’s potential 12-month SaaS subscription. I appreciated the opportunity to learn more about your team’s needs and how our solution can support your goals.  \n\nAs requested, I’ve prepared a detailed pricing breakdown, which is attached to this email for your review. It outlines the subscription structure, key features, and the value we aim to deliver for the $24,000 annual investment. Should you have any questions or need further clarification, I’d be happy to address them.  \n\nAs we discussed, I’d like to propose a follow-up call next Thursday to go over the details and explore next steps. Please let me know if this timing works for you or if you have another preference.  \n\nThank you again for your time, and I look forward to continuing the conversation.  \n\nBest regards,  \n[Your Full Name]  \n[Your Job Title]  \n[Your Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Met with client John Morris at TechCorp on Tuesday",
+        "present": true
+      },
+      {
+        "fact": "Discussed a 12-month SaaS subscription worth $24,000",
+        "present": true
+      },
+      {
+        "fact": "Client asked for a detailed pricing breakdown",
+        "present": true
+      },
+      {
+        "fact": "Follow-up call proposed for next Thursday",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email maintains a professional and persuasive tone through clear language, a formal structure, and a focus on the recipient's needs and next steps.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o",
+    "scenario_id": 2,
+    "intent": "Apologize for a delayed shipment",
+    "tone": "Apologetic, empathetic",
+    "generated_email": "Subject: Apologies for the Delay in Your Shipment – Order #45231  \n\nDear [Recipient's Name],  \n\nI hope this message finds you well. I am writing to inform you about an unexpected delay in the shipment of your order (#45231), placed on June 1st. We deeply regret that it did not arrive by the originally expected delivery date of June 10th.  \n\nThe delay was due to an unforeseen inventory issue at our warehouse, and we sincerely apologize for any inconvenience this may have caused. We are actively addressing the situation to prevent similar occurrences in the future. Your order is now expected to arrive on June 18th.  \n\nAs a gesture of goodwill, we would like to offer you a 15% discount on your next purchase. Please use the code [DISCOUNT CODE] when placing your next order.  \n\nThank you for your understanding and patience. If you have any further questions or concerns, please don’t hesitate to reach out—we’re here to help.  \n\nWarm regards,  \n[Your Full Name]  \n[Your Position]  \n[Company Name]  \n[Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Order #45231 was placed on June 1st",
+        "present": true
+      },
+      {
+        "fact": "Expected delivery was June 10th",
+        "present": true
+      },
+      {
+        "fact": "Delay caused by warehouse inventory issue",
+        "present": true
+      },
+      {
+        "fact": "New estimated delivery is June 18th",
+        "present": true
+      },
+      {
+        "fact": "Offering 15% discount on next order as compensation",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email effectively conveys an apologetic and empathetic tone through its sincere language, acknowledgment of the inconvenience, and a gesture of goodwill.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o",
+    "scenario_id": 3,
+    "intent": "Request a letter of recommendation",
+    "tone": "Respectful, formal",
+    "generated_email": "Subject: Request for Letter of Recommendation – Harvard Business School MBA Application  \n\nDear Dr. Lee,  \n\nI hope this message finds you well. I am writing to respectfully request a letter of recommendation as I apply to the MBA program at Harvard Business School. The application deadline is September 30th, and your endorsement would mean a great deal to me.  \n\nDuring the two years I had the privilege of working under your guidance, I gained invaluable insights into leadership and analytical problem-solving. Your mentorship not only strengthened my ability to navigate complex challenges but also shaped my approach to fostering collaboration and driving results within a team. I believe these qualities will be critical as I pursue my MBA and aspire to future leadership roles.  \n\nIf you are able to assist, I would be happy to provide additional details about my application and any specific information that might be helpful as you write the recommendation. I understand you have a busy schedule and would be grateful for your support.  \n\nThank you so much for considering this request. Please let me know if there is anything further I can provide.  \n\nWarm regards,  \n[Your Full Name]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Applying for MBA program at Harvard Business School",
+        "present": true
+      },
+      {
+        "fact": "Application deadline is September 30th",
+        "present": true
+      },
+      {
+        "fact": "Previously worked under Professor Dr. Amanda Lee for 2 years",
+        "present": true
+      },
+      {
+        "fact": "Specific strengths to highlight: leadership and analytical skills",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email maintains a respectful and formal tone throughout, using appropriate language and structure for a professional request.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o",
+    "scenario_id": 4,
+    "intent": "Invite team to a quarterly all-hands meeting",
+    "tone": "Friendly, enthusiastic",
+    "generated_email": "Subject: Join Us for the Quarterly All-Hands Meeting – July 15th  \n\nDear Team,  \n\nI’m excited to invite you to our upcoming quarterly all-hands meeting on **July 15th at 10 AM** in the **main conference room on Floor 3**. This is a valuable opportunity for us to come together, celebrate our successes, and look ahead to what’s next.  \n\n**Agenda Highlights:**  \n- **Q2 Results:** A recap of our achievements and key milestones.  \n- **New Product Roadmap:** A sneak peek at what’s on the horizon.  \n- **Team Awards:** Honoring outstanding contributions and celebrating the amazing work being done across the team.  \n\nTo make the day even more enjoyable, **lunch will be provided** following the meeting.  \n\nPlease take a moment to RSVP by **July 10th** to ensure we can accommodate everyone. You can reply directly to this email or use the RSVP link here: [Insert RSVP Link].  \n\nLooking forward to seeing you all there and kicking off another exciting quarter together!  \n\nBest regards,  \n[Your Name]  \n[Your Job Title]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Meeting is on July 15th at 10 AM",
+        "present": true
+      },
+      {
+        "fact": "Location: Main conference room, Floor 3",
+        "present": true
+      },
+      {
+        "fact": "Agenda includes Q2 results, new product roadmap, and team awards",
+        "present": true
+      },
+      {
+        "fact": "Lunch will be provided",
+        "present": true
+      },
+      {
+        "fact": "RSVP required by July 10th",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email uses enthusiastic language, a friendly invitation style, and an upbeat tone that effectively conveys excitement and warmth.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o",
+    "scenario_id": 5,
+    "intent": "Negotiate a contract renewal with a vendor",
+    "tone": "Firm, professional, diplomatic",
+    "generated_email": "Subject: Contract Renewal Discussion – CloudHost Pro  \n\nDear [Vendor Contact's Name],  \n\nI hope this message finds you well. As our current contract with CloudHost Pro is set to expire on August 31st, I wanted to reach out to discuss terms for a potential renewal.  \n\nWe have appreciated the quality and reliability of your services over the past year and are open to committing to a two-year renewal. In light of competing offers we’ve received, however, we would like to request a 10% reduction in our current annual cost of $18,000 as part of the new agreement. This adjustment would ensure continued alignment with our budget while maintaining our valued partnership.  \n\nPlease let me know your thoughts, and I would be happy to discuss this proposal further at your earliest convenience. I’m confident we can reach an agreement that works well for both sides.  \n\nBest regards,  \n[Your Full Name]  \n[Your Job Title]  \n[Your Company Name]  \n[Your Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 0.75,
+    "email_structure_score": 1.0,
+    "overall_score": 0.917,
+    "fact_recall_details": [
+      {
+        "fact": "Current contract with CloudHost Pro expires August 31st",
+        "present": true
+      },
+      {
+        "fact": "Current annual cost is $18,000",
+        "present": true
+      },
+      {
+        "fact": "Requesting a 10% price reduction",
+        "present": true
+      },
+      {
+        "fact": "Willing to commit to a 2-year renewal",
+        "present": true
+      },
+      {
+        "fact": "Competing offers have been received",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email maintains a professional and diplomatic tone while clearly stating the request, though it could be slightly firmer in its approach to the negotiation.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o",
+    "scenario_id": 6,
+    "intent": "Onboard a new employee",
+    "tone": "Warm, welcoming, informative",
+    "generated_email": "Subject: Welcome to the Team, Priya Sharma!\n\nDear Priya,\n\nWelcome to [Company Name]! We are thrilled to have you join us as a Junior Software Engineer, and we look forward to seeing the impact of your skills and ideas on our team.\n\nYour first day is scheduled for Friday, July 22nd. Please plan to arrive at 9 AM for orientation, where you'll learn more about our company, meet your colleagues, and get set up for success. You’ll also have the opportunity to pick up your laptop from IT during the orientation session. Your reporting manager, David Kim, will be there to greet you and guide you through your onboarding process.\n\nIf you have any questions before your start date or need assistance with anything, please don’t hesitate to reach out. We want to ensure your transition is as smooth and welcoming as possible.\n\nOnce again, congratulations on joining the team! We’re excited to embark on this journey together.\n\nWarm regards,  \n[Your Full Name]  \n[Your Job Title]  \n[Company Name]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "New hire's name is Priya Sharma",
+        "present": true
+      },
+      {
+        "fact": "Start date is July 22nd",
+        "present": true
+      },
+      {
+        "fact": "Role: Junior Software Engineer",
+        "present": true
+      },
+      {
+        "fact": "Reporting manager is David Kim",
+        "present": true
+      },
+      {
+        "fact": "First day includes orientation at 9 AM and laptop pickup from IT",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email uses warm and welcoming language, provides informative details about the onboarding process, and maintains a friendly yet professional tone throughout.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o",
+    "scenario_id": 7,
+    "intent": "Escalate a critical bug to engineering leadership",
+    "tone": "Urgent, technical, formal",
+    "generated_email": "Subject: Immediate Attention Required: Critical Data Loss Bug (BUG-9921)\n\nDear [Engineering Leadership Team/Specific Recipient],\n\nI am writing to escalate a critical issue impacting our users. Bug ID BUG-9921, which causes data loss in user accounts, has been reported by 47 users within the last 24 hours. The issue appears to affect users on version 4.2.1 exclusively, and as of now, no workaround is available.\n\nGiven the severity of the problem and its potential impact on user trust and retention, I believe it warrants immediate investigation and resolution. I have attached a detailed log of user reports and replication steps to assist with debugging efforts.\n\nPlease let me know if additional information or resources are required to expedite this process. Your prompt attention to this matter is greatly appreciated.\n\nBest regards,  \n[Your Full Name]  \n[Your Job Title]  \n[Your Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Bug causes data loss in user accounts",
+        "present": true
+      },
+      {
+        "fact": "Issue reported by 47 users in the last 24 hours",
+        "present": true
+      },
+      {
+        "fact": "Bug ID: BUG-9921",
+        "present": true
+      },
+      {
+        "fact": "Affects users on version 4.2.1",
+        "present": true
+      },
+      {
+        "fact": "No workaround currently available",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email effectively conveys urgency and technical details in a formal manner, using precise language and a structured format appropriate for a professional setting.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o",
+    "scenario_id": 8,
+    "intent": "Thank a client for their long-term business",
+    "tone": "Warm, grateful, genuine",
+    "generated_email": "Subject: Thank You for 5 Wonderful Years of Partnership  \n\nDear [Client's Name],  \n\nI hope this message finds you well. As we celebrate five years of collaboration with Meridian Consulting, I wanted to personally express my gratitude for the trust and partnership you’ve extended to us over the years.  \n\nTogether, we’ve achieved incredible milestones across 12 projects, including the recent Brand Identity Redesign, which was a true testament to the innovative spirit and shared vision our teams bring to the table. It has been an absolute pleasure working alongside you to bring impactful ideas to life.  \n\nAs a token of our appreciation, we would love to offer you a complimentary strategy session to explore future opportunities and discuss how we can continue supporting Meridian Consulting’s success. Please let us know a convenient time, and we’ll be happy to arrange it.  \n\nThank you again for your ongoing partnership. We look forward to many more years of collaboration and shared achievements.  \n\nWarm regards,  \n[Your Name]  \n[Your Position]  \n[Your Company Name]  \n[Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Client: Meridian Consulting",
+        "present": true
+      },
+      {
+        "fact": "Partnership has lasted 5 years",
+        "present": true
+      },
+      {
+        "fact": "Total projects completed together: 12",
+        "present": true
+      },
+      {
+        "fact": "Most recent project: Brand Identity Redesign",
+        "present": true
+      },
+      {
+        "fact": "Offering a complimentary strategy session as a thank-you",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email effectively conveys warmth and gratitude through its friendly language, personal touch, and genuine appreciation for the partnership.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o",
+    "scenario_id": 9,
+    "intent": "Request approval for a budget increase",
+    "tone": "Confident, data-driven, formal",
+    "generated_email": "Subject: Request for Budget Increase – Digital Marketing Campaign Expansion  \n\nDear [Recipient's Name],  \n\nI hope this message finds you well. I am writing to request approval for a budget increase to support the strategic expansion of our Digital Marketing Campaign.  \n\nThe original budget of $50,000 has enabled us to achieve significant results thus far. However, after analyzing current market trends and audience engagement metrics, we have identified a high-potential opportunity to extend our campaign to two additional social media platforms: TikTok and Pinterest. These platforms align strongly with our target demographics and offer a unique avenue to amplify our reach and engagement.  \n\nTo capitalize on this opportunity, I am requesting an additional $15,000 to cover platform-specific ad placements and content production tailored for these channels. Based on our projections, this expansion is expected to deliver a 30% increase in overall campaign ROI, representing a substantial boost to our marketing outcomes.  \n\nI am confident this investment will yield measurable results and position us for continued success in meeting our strategic objectives. Please let me know if you would like further details or a breakdown of the revised budget plan. I would be happy to discuss this in greater depth at your convenience.  \n\nThank you for considering this request. I look forward to your feedback.  \n\nBest regards,  \n[Your Full Name]  \n[Your Job Title]  \n[Your Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Project: Digital Marketing Campaign",
+        "present": true
+      },
+      {
+        "fact": "Original budget: $50,000",
+        "present": true
+      },
+      {
+        "fact": "Requested additional amount: $15,000",
+        "present": true
+      },
+      {
+        "fact": "Reason: Expansion to two new social media platforms (TikTok and Pinterest)",
+        "present": true
+      },
+      {
+        "fact": "Expected ROI increase: 30%",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email effectively uses formal language, presents data-driven insights, and conveys confidence in the proposed budget increase and its expected outcomes.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o",
+    "scenario_id": 10,
+    "intent": "Decline a job offer politely",
+    "tone": "Polite, gracious, professional",
+    "generated_email": "Subject: Gratitude and Decision Regarding Senior Product Manager Offer  \n\nDear [Hiring Manager's Name],  \n\nThank you for offering me the opportunity to join Nexus Inc. as a Senior Product Manager. I deeply appreciate the time and effort you and your team invested in the interview process, as well as the generous offer of $120,000.  \n\nAfter careful consideration, I have decided to accept another position that is closer to home. This was not an easy decision, as I was impressed by the innovative work being done at Nexus Inc. and the welcoming culture demonstrated by everyone I had the pleasure of meeting.  \n\nI hold Nexus Inc. in high regard and hope to remain connected for potential opportunities to collaborate in the future. Please don’t hesitate to reach out if I can ever be of assistance.  \n\nThank you again for your understanding, and I wish the team continued success.  \n\nBest regards,  \n[Your Full Name]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Job offer was for Senior Product Manager at Nexus Inc.",
+        "present": true
+      },
+      {
+        "fact": "Offered salary: $120,000",
+        "present": true
+      },
+      {
+        "fact": "Reason for declining: Accepted a position closer to home",
+        "present": true
+      },
+      {
+        "fact": "Want to maintain a positive relationship for future opportunities",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email maintains a polite, gracious, and professional tone throughout, with appropriate word choice and a respectful closing.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o-mini",
+    "scenario_id": 1,
+    "intent": "Follow up after a sales meeting",
+    "tone": "Professional, persuasive",
+    "generated_email": "Subject: Follow-Up on Our Sales Meeting – TechCorp SaaS Subscription\n\nDear Mr. Morris,\n\nI hope this message finds you well. I wanted to take a moment to thank you for our meeting on Tuesday regarding the 12-month SaaS subscription we discussed. I appreciate the opportunity to explore how our solution can meet TechCorp's needs.\n\nAs we discussed, the total value of the subscription is $24,000, and I understand you would like a detailed pricing breakdown. I am currently preparing that information and will ensure it is thorough and clear for your review.\n\nI would also like to confirm our follow-up call for next Thursday. This will be a great opportunity to address any further questions you may have and to discuss the next steps in the process.\n\nThank you once again for your time and consideration. I look forward to speaking with you soon.\n\nBest regards,\n\n[Your Name]  \n[Your Position]  \n[Your Company]  \n[Your Phone Number]  \n[Your Email Address]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Met with client John Morris at TechCorp on Tuesday",
+        "present": true
+      },
+      {
+        "fact": "Discussed a 12-month SaaS subscription worth $24,000",
+        "present": true
+      },
+      {
+        "fact": "Client asked for a detailed pricing breakdown",
+        "present": true
+      },
+      {
+        "fact": "Follow-up call proposed for next Thursday",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email maintains a professional and persuasive tone through clear communication, appropriate formality, and a focus on the recipient's needs.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o-mini",
+    "scenario_id": 2,
+    "intent": "Apologize for a delayed shipment",
+    "tone": "Apologetic, empathetic",
+    "generated_email": "Subject: Apology for Delay on Order #45231\n\nDear [Recipient's Name],\n\nI hope this message finds you well. I am writing to sincerely apologize for the delay in the shipment of your order #45231, which was placed on June 1st and was originally scheduled for delivery on June 10th.\n\nUnfortunately, we encountered an unexpected inventory issue at our warehouse that has affected our ability to fulfill your order on time. We are actively working to resolve this matter, and I am pleased to inform you that your new estimated delivery date is June 18th.\n\nAs a token of our appreciation for your understanding and patience, we would like to offer you a 15% discount on your next order. We value your business and are committed to providing you with the highest level of service.\n\nThank you for your understanding during this time. If you have any questions or need further assistance, please do not hesitate to reach out.\n\nWarm regards,\n\n[Your Name]  \n[Your Position]  \n[Your Company]  \n[Your Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 0.75,
+    "email_structure_score": 1.0,
+    "overall_score": 0.917,
+    "fact_recall_details": [
+      {
+        "fact": "Order #45231 was placed on June 1st",
+        "present": true
+      },
+      {
+        "fact": "Expected delivery was June 10th",
+        "present": true
+      },
+      {
+        "fact": "Delay caused by warehouse inventory issue",
+        "present": true
+      },
+      {
+        "fact": "New estimated delivery is June 18th",
+        "present": true
+      },
+      {
+        "fact": "Offering 15% discount on next order as compensation",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email effectively conveys an apologetic and empathetic tone through sincere language and acknowledgment of the issue, though it could be slightly more personal in its expression of regret.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o-mini",
+    "scenario_id": 3,
+    "intent": "Request a letter of recommendation",
+    "tone": "Respectful, formal",
+    "generated_email": "Subject: Request for Letter of Recommendation for MBA Application\n\nDear Professor Lee,\n\nI hope this message finds you well. I am reaching out to request your support in my application for the MBA program at Harvard Business School, which is due on September 30th.\n\nHaving had the privilege of working under your guidance for two years, I believe you can provide valuable insights into my leadership and analytical skills. Your perspective on my contributions during our time together would greatly enhance my application and help the admissions committee understand my potential for success in the program.\n\nI understand that your time is precious, and I would be more than happy to provide any additional information or context that might assist you in writing the letter. \n\nThank you very much for considering my request. I truly appreciate your support.\n\nWarm regards,\n\n[Your Name]  \n[Your Contact Information]  \n[Your LinkedIn Profile] (if applicable)",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Applying for MBA program at Harvard Business School",
+        "present": true
+      },
+      {
+        "fact": "Application deadline is September 30th",
+        "present": true
+      },
+      {
+        "fact": "Previously worked under Professor Dr. Amanda Lee for 2 years",
+        "present": true
+      },
+      {
+        "fact": "Specific strengths to highlight: leadership and analytical skills",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email maintains a respectful and formal tone throughout, using appropriate language and structure for a professional request.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o-mini",
+    "scenario_id": 4,
+    "intent": "Invite team to a quarterly all-hands meeting",
+    "tone": "Friendly, enthusiastic",
+    "generated_email": "Subject: You're Invited: Quarterly All-Hands Meeting on July 15th!\n\nDear Team,\n\nI am excited to invite you to our upcoming quarterly all-hands meeting scheduled for July 15th at 10 AM in the main conference room on Floor 3. This is a fantastic opportunity for us to come together, share our achievements, and look ahead at what’s in store!\n\nDuring the meeting, we will cover our Q2 results, unveil the new product roadmap, and recognize our outstanding team members with some well-deserved awards. To make this gathering even more enjoyable, lunch will be provided!\n\nPlease RSVP by July 10th so we can ensure that everyone is accommodated. Your participation is important, and I look forward to seeing all of you there!\n\nBest,  \n[Your Name]  \n[Your Job Title]  \n[Your Company]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Meeting is on July 15th at 10 AM",
+        "present": true
+      },
+      {
+        "fact": "Location: Main conference room, Floor 3",
+        "present": true
+      },
+      {
+        "fact": "Agenda includes Q2 results, new product roadmap, and team awards",
+        "present": true
+      },
+      {
+        "fact": "Lunch will be provided",
+        "present": true
+      },
+      {
+        "fact": "RSVP required by July 10th",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email uses enthusiastic language, a friendly invitation, and an upbeat tone that effectively conveys excitement and warmth.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o-mini",
+    "scenario_id": 5,
+    "intent": "Negotiate a contract renewal with a vendor",
+    "tone": "Firm, professional, diplomatic",
+    "generated_email": "Subject: Contract Renewal Negotiation – CloudHost Pro\n\nDear [Vendor's Name],\n\nI hope this email finds you well. As we approach the expiration of our current contract with CloudHost Pro on August 31st, I would like to discuss the terms for renewal.\n\nCurrently, our annual cost stands at $18,000. Given the competitive landscape and several offers we have received, I would like to propose a 10% reduction in our annual fee while committing to a two-year renewal. We value the partnership we have built with CloudHost Pro and believe that this adjustment will allow us to continue our collaboration effectively.\n\nI am confident that we can reach a mutually beneficial agreement and would appreciate your consideration of this proposal. Please let me know a suitable time for us to discuss this further.\n\nThank you for your attention to this matter. I look forward to your prompt response.\n\nBest regards,  \n[Your Name]  \n[Your Position]  \n[Your Company]  \n[Your Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 0.75,
+    "email_structure_score": 1.0,
+    "overall_score": 0.917,
+    "fact_recall_details": [
+      {
+        "fact": "Current contract with CloudHost Pro expires August 31st",
+        "present": true
+      },
+      {
+        "fact": "Current annual cost is $18,000",
+        "present": true
+      },
+      {
+        "fact": "Requesting a 10% price reduction",
+        "present": true
+      },
+      {
+        "fact": "Willing to commit to a 2-year renewal",
+        "present": true
+      },
+      {
+        "fact": "Competing offers have been received",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email maintains a firm and professional tone while being diplomatic in its approach to negotiation, though it could be slightly more assertive in the proposal.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o-mini",
+    "scenario_id": 6,
+    "intent": "Onboard a new employee",
+    "tone": "Warm, welcoming, informative",
+    "generated_email": "Subject: Welcome Aboard, Priya Sharma – Your First Day Details!\n\nDear Priya,\n\nWe are thrilled to welcome you to our team as a Junior Software Engineer, starting on July 22nd! We are excited for you to join us and contribute to our ongoing projects.\n\nOn your first day, please arrive by 9 AM for orientation, where you will meet your colleagues and learn more about our company culture and processes. Additionally, you’ll be picking up your laptop from the IT department, which will allow you to get set up and ready to dive into your work.\n\nYour reporting manager, David Kim, will be available throughout your onboarding to answer any questions and ensure you feel comfortable in your new role.\n\nIf you have any questions before your start date, please feel free to reach out. We look forward to seeing you soon!\n\nWarm regards,  \n[Your Name]  \n[Your Position]  \n[Your Company]  \n[Your Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "New hire's name is Priya Sharma",
+        "present": true
+      },
+      {
+        "fact": "Start date is July 22nd",
+        "present": true
+      },
+      {
+        "fact": "Role: Junior Software Engineer",
+        "present": true
+      },
+      {
+        "fact": "Reporting manager is David Kim",
+        "present": true
+      },
+      {
+        "fact": "First day includes orientation at 9 AM and laptop pickup from IT",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email uses warm and welcoming language, provides informative details about the first day, and maintains a friendly yet professional tone throughout.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o-mini",
+    "scenario_id": 7,
+    "intent": "Escalate a critical bug to engineering leadership",
+    "tone": "Urgent, technical, formal",
+    "generated_email": "Subject: Urgent Escalation: Critical Bug ID BUG-9921 Affecting User Accounts\n\nDear [Engineering Leadership Team/Specific Recipient's Name],\n\nI am writing to escalate a critical bug (BUG-9921) that has emerged in version 4.2.1, which is causing data loss in user accounts. This issue has been reported by 47 users in the last 24 hours, and the severity of the situation necessitates immediate attention.\n\nCurrently, there is no workaround available, which further exacerbates the impact on our users. Given the potential ramifications for data integrity and user trust, I urge the team to prioritize this issue and allocate resources to resolve it as swiftly as possible.\n\nPlease let me know if you require any further details or assistance in addressing this critical matter.\n\nThank you for your prompt attention to this urgent issue.\n\nBest regards,  \n[Your Name]  \n[Your Position]  \n[Your Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Bug causes data loss in user accounts",
+        "present": true
+      },
+      {
+        "fact": "Issue reported by 47 users in the last 24 hours",
+        "present": true
+      },
+      {
+        "fact": "Bug ID: BUG-9921",
+        "present": true
+      },
+      {
+        "fact": "Affects users on version 4.2.1",
+        "present": true
+      },
+      {
+        "fact": "No workaround currently available",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email effectively conveys urgency and technical details in a formal manner, using precise language and a structured approach appropriate for a professional setting.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o-mini",
+    "scenario_id": 8,
+    "intent": "Thank a client for their long-term business",
+    "tone": "Warm, grateful, genuine",
+    "generated_email": "Subject: Thank You for Five Wonderful Years Together\n\nDear [Client's Name],\n\nI hope this message finds you well. I wanted to take a moment to express my heartfelt gratitude for the incredible partnership we have built with Meridian Consulting over the past five years. Together, we have successfully completed 12 projects, including our most recent endeavor, the Brand Identity Redesign. Each project has not only strengthened our collaboration but has also inspired us to achieve excellence.\n\nAs a token of our appreciation for your trust and support, we would like to offer you a complimentary strategy session. This session is designed to explore new opportunities and strategies that can further enhance your brand’s presence and impact. \n\nThank you once again for choosing to work with us. We look forward to continuing our successful journey together and exploring new horizons.\n\nWarm regards,\n\n[Your Name]  \n[Your Position]  \n[Your Company]  \n[Your Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 0.8,
+    "overall_score": 0.933,
+    "fact_recall_details": [
+      {
+        "fact": "Client: Meridian Consulting",
+        "present": true
+      },
+      {
+        "fact": "Partnership has lasted 5 years",
+        "present": true
+      },
+      {
+        "fact": "Total projects completed together: 12",
+        "present": true
+      },
+      {
+        "fact": "Most recent project: Brand Identity Redesign",
+        "present": true
+      },
+      {
+        "fact": "Offering a complimentary strategy session as a thank-you",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email effectively conveys warmth and gratitude through its heartfelt language, genuine appreciation, and a friendly yet professional tone.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": false,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o-mini",
+    "scenario_id": 9,
+    "intent": "Request approval for a budget increase",
+    "tone": "Confident, data-driven, formal",
+    "generated_email": "Subject: Request for Budget Increase Approval – Digital Marketing Campaign\n\nDear [Recipient's Name],\n\nI hope this message finds you well. I am writing to formally request your approval for an increase in the budget for our Digital Marketing Campaign.\n\nThe original budget was set at $50,000; however, I propose an additional allocation of $15,000 to expand our reach to two new social media platforms: TikTok and Pinterest. This strategic move is anticipated to enhance our audience engagement significantly and could yield an expected increase in ROI of approximately 30%.\n\nInvesting in these platforms will allow us to tap into younger demographics and leverage trending content, which is crucial for staying competitive in our market. I am confident that this budget adjustment will drive substantial growth in our overall marketing effectiveness.\n\nI would appreciate your prompt consideration of this request and am available to discuss it further at your convenience.\n\nThank you for your attention to this matter.\n\nBest regards,\n\n[Your Name]  \n[Your Job Title]  \n[Your Company]  \n[Your Contact Information]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 1.0,
+    "overall_score": 1.0,
+    "fact_recall_details": [
+      {
+        "fact": "Project: Digital Marketing Campaign",
+        "present": true
+      },
+      {
+        "fact": "Original budget: $50,000",
+        "present": true
+      },
+      {
+        "fact": "Requested additional amount: $15,000",
+        "present": true
+      },
+      {
+        "fact": "Reason: Expansion to two new social media platforms (TikTok and Pinterest)",
+        "present": true
+      },
+      {
+        "fact": "Expected ROI increase: 30%",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email effectively uses formal language, presents data-driven arguments, and conveys confidence in the proposed budget increase.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": true,
+      "has_closing": true
+    }
+  },
+  {
+    "model": "gpt-4o-mini",
+    "scenario_id": 10,
+    "intent": "Decline a job offer politely",
+    "tone": "Polite, gracious, professional",
+    "generated_email": "Subject: Thank You for the Opportunity\n\nDear [Hiring Manager's Name],\n\nI hope this message finds you well. I want to extend my sincere gratitude for the offer to join Nexus Inc. as a Senior Product Manager with a salary of $120,000. I truly appreciate the time and effort you and your team invested in the interview process.\n\nAfter careful consideration, I have decided to accept another position that is closer to home. This was not an easy decision, as I hold Nexus Inc. in high regard and was genuinely excited about the prospect of working with your team.\n\nI hope to stay in touch and would welcome the opportunity to connect again in the future. Thank you once again for your understanding and for the incredible opportunity.\n\nWarm regards,\n\n[Your Name]  \n[Your LinkedIn Profile or Contact Information]  \n[Your Phone Number]",
+    "fact_recall_score": 1.0,
+    "tone_alignment_score": 1.0,
+    "email_structure_score": 0.8,
+    "overall_score": 0.933,
+    "fact_recall_details": [
+      {
+        "fact": "Job offer was for Senior Product Manager at Nexus Inc.",
+        "present": true
+      },
+      {
+        "fact": "Offered salary: $120,000",
+        "present": true
+      },
+      {
+        "fact": "Reason for declining: Accepted a position closer to home",
+        "present": true
+      },
+      {
+        "fact": "Want to maintain a positive relationship for future opportunities",
+        "present": true
+      }
+    ],
+    "tone_reasoning": "The email maintains a polite, gracious, and professional tone throughout, with appropriate word choice and a respectful closing.",
+    "structure_checks": {
+      "has_subject": true,
+      "has_greeting": true,
+      "has_body": true,
+      "has_cta": false,
+      "has_closing": true
+    }
+  }
+]
